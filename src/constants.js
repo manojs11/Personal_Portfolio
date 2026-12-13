@@ -49,9 +49,7 @@ import foodDeliveryLogo from './assets/work_logo/food_app.png';
 import travelLogo from './assets/work_logo/ai_travel.png';
 import crudLogo from './assets/work_logo/CRUD_Bootstrap.png';
 import reactCrudLogo from './assets/work_logo/React_CRUD.png';
-// import cmLogo from './assets/work_logo/cm.png';
-// import imagesearchLogo from './assets/work_logo/image_search.png';
-// import removebgLogo from './assets/work_logo/remove_bg.png';
+
 
 
 export const SkillsInfo = [
